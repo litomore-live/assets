@@ -7,6 +7,7 @@
 | Asset | Dimensions (px) |
 | --- | --- |
 | [Repository cover](covers/repository/assets.png) | 1774 × 887 |
+| [GitHub organization profile cover](covers/profile/readme.webp) · [Original PNG](covers/profile/source.png) · [Prompt](prompts/profile-cover.txt) | 1983 × 793 |
 | [GitHub organization avatar](organization/github-avatar.png) · [Prompts](prompts/organization-avatar.txt) | 1254 × 1254 |
 | [Website hero character](characters/pixel-streamer/hero.webp) | 800 × 800 |
 | [Original character artwork](characters/pixel-streamer/source.png) | 1254 × 1254 |

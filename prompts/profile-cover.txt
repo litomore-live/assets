@@ -1,0 +1,6 @@
+Generated with the built-in image_gen tool.
+Character reference: characters/pixel-streamer/source.png
+Original cover: covers/profile/source.png
+Lossless README export: covers/profile/readme.webp
+
+Use case: compositing. Turn the supplied transparent pixel-streamer artwork into a wide, full-bleed 2.5:1 GitHub organization profile cover. Place the original cutout on the right, bottom aligned, uniformly scaled, with her complete hair and headphones inside the frame. Preserve her original face, pose, proportions and stepped square pixels. On the left, set the exact title “LitoMore Live” on two lines in oversized deep plum pixel lettering with a short hot pink offset shadow. Treat the title like a retro game title screen. Frame it loosely with a mint pixel chat bubble containing a tiny heart and a few small four-point stars. Warm white background with a subtle lavender square grid, mint checker accents in opposite corners. Keep ample breathing room. Crisp hard-edged 16/32-bit sprite art throughout. Only text: “LitoMore Live”.
