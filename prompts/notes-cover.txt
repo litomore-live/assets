@@ -1,0 +1,14 @@
+Use case: style-transfer
+Asset type: 2:1 GitHub README cover for LitoMore Live Notes.
+
+Reference files in litomore-live/assets:
+1. characters/pixel-streamer/source.png is the reference for the character's identity, proportions, and pixel work.
+2. covers/repository/assets.png is the cover to adapt. Make a companion cover for the daily stream notes archive.
+
+Keep the wide landscape composition of reference 2. On the left, set the small, letter-spaced brand name "LITOMORE LIVE" above the very large lowercase title "notes". Use the same blocky deep-purple pixel lettering and hot-pink offset shadow. Give both lines room to breathe. Only these two strings should appear in the artwork.
+
+Under the title, replace the folder and color swatches with a single open mint-covered pocket notebook, slightly tilted, with a visible center fold, cream pages, a pink ribbon bookmark, and a few short lavender ruled lines. A small pink pencil rests diagonally on the right page. Treat it as one bold, readable pixel sprite. Keep a few small pixel hearts and yellow sparkles around it.
+
+On the right, retain the original smiling streamer resting her cheek on her hand. Match her purple twin tails, pink cat-icon headphones, pink cross and mint hair clips, heart choker, and lavender sweater with its controller motif. Preserve her original face height, anatomy, and portrait proportions. Keep the face, headphones, and all letters clear at thumbnail size.
+
+Use crisp square pixel clusters throughout, stepped dark outlines, and hard-edged limited-color shading. Keep the warm #fff8ff background with its fine pale lavender grid, deep #28163e ink, #7745f5 purple, #ff5bbd pink, #a0f6e5 mint, and small butter-yellow accents. Full bleed, no outer frame, extra writing, or watermark.
