@@ -1,5 +1,5 @@
-# 资产维护
+# Asset maintenance
 
-生成或修改直播间封面前，先阅读 `covers/live/README.md`，遵循其中的构图、裁切、风格与导出约定。
+Before creating or editing a livestream cover, read `covers/live/README.md` and follow its guidelines for composition, cropping, style, and export.
 
-仓库封面的人物也须保留原始角色的方块像素、阶梯轮廓和硬边色块，不能只有文字与装饰保持像素风、人物却变成平滑插画。检查 PNG 与无损 WebP 一致，并保持人物原比例。
+On the repository cover, the character must retain the original square pixels, stepped outlines, and hard-edged blocks of color. Apply the pixel style to the character as well as the lettering and decorations. Preserve the character's original proportions and verify that the lossless WebP matches the PNG pixel for pixel.

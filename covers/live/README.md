@@ -1,39 +1,39 @@
-# 直播间封面设计约定
+# Livestream cover design guidelines
 
-角色参考：[像素角色原图](../../characters/pixel-streamer/source.png)。标题和装饰随直播主题调整，保留这套角色与视觉风格。
+Use the [original pixel character](../../characters/pixel-streamer/source.png) as the reference for every cover. Adapt the title and decorations to each stream's theme while keeping the same character and visual style.
 
-## 比例与构图
+## Aspect ratio and composition
 
-- **保持人物原始比例**：锁定参考图的脸型、头身比和姿势；人物及整图只能等比例缩放，不得横向拉宽或纵向压扁。编辑背景时尽量保持人物本身不变。必须以最初透明角色图作为主要身份与比例参考，不沿用多轮重绘后的角色作为比例基准。
-- 输出尺寸不符时，通过等比缩放、裁切或扩展背景适配；不得用强制宽高的方式拉伸（例如 ImageMagick 的 `-resize 宽x高!`）。导出时核对横纵缩放系数一致，并与角色参考图目视比对。
-- 生成一张 **2048 × 1536（4:3）主图**，再从正中裁出 **1920 × 1080（16:9）**：左右各裁 64、上下各裁 228 像素。两个版本使用同一张图。
-- 标题、LIVE 标识、角色的头部、脸和耳机，以及主要图形，都放在 **x = 64～1984、y = 228～1308** 的居中裁切范围内，保持完整并尽量留出视觉余量。
-- 4:3 是一张完整的封面。上下使用**更大、更密、成组叠放**的像素窗口、文件夹、代码卡片、键盘、手柄和节点，组成贯穿画面宽度的装饰组合；用棋盘格、轨迹、爱心和星星填补组间空隙，不能只排一行小图标或留下大块空白。
-- 上下装饰可以在 16:9 中被裁掉；不能依赖这些装饰传递重要信息。装饰保持轻重层次，避免遮挡标题或角色。较大的窗口、键盘等尽量完整放进被裁区域，避免 16:9 边缘留下半截大图形。
+- **Preserve the character's original proportions.** Use the original transparent artwork as the reference for identity, face shape, head-to-body ratio, and pose. Later redraws can introduce distortions. Scale the character and the full cover uniformly. When editing the background, keep the character intact wherever possible.
+- If the image dimensions differ from the target, scale uniformly, crop, or extend the background to fit. Avoid commands that force both dimensions, such as ImageMagick's `-resize WIDTHxHEIGHT!`. At export, verify that the horizontal and vertical scale factors match and compare the character visually with the reference.
+- Create one **2048 × 1536 (4:3) master**. Crop 64 pixels from each side and 228 pixels from both the top and bottom to produce the **1920 × 1080 (16:9) version** from that same image.
+- Keep the title, LIVE badge, character's entire head, face and headphones, and main graphics inside the **center crop (x = 64–1984, y = 228–1308)**. Leave some space between these elements and the crop edges wherever possible.
+- The 4:3 master should work as a finished cover in its own right. Fill the top and bottom with **large, densely packed, overlapping groups** of pixel windows, folders, code cards, keyboards, gamepads, and nodes across the width of the image. Connect the groups with checkerboard patterns, trails, hearts, and stars. A single row of small icons leaves too much empty space.
+- Use the top and bottom bands for decorations that can be cropped away. Keep essential information in the center. Vary the visual weight of the decorations and keep the title and character unobstructed. Where possible, fit larger objects such as windows and keyboards entirely inside the cropped-off bands so the 16:9 edges look clean.
 
-## 风格与文案
+## Style and cover text
 
-- e-girl 多巴胺配色、日式电子游戏像素 anime 风；保留方形像素、阶梯轮廓、深色描边和错位阴影。
-- 配色以浅底 `#fff8ff`、亮粉 `#ff5bbd`、紫色 `#7745f5`、深紫 `#28163e`、薄荷绿 `#a0f6e5` 为主，少量黄色点缀。
-- 沿用紫发、粉色猫图案耳机、粉色与薄荷绿发夹、爱心项链、紫色宽松毛衣的角色；默认保持开心、托腮的形象。
-- 左侧大标题，右侧角色，配少量与主题相关的像素图形。默认标题为「开源项目维护」，分成「开源项目」「维护」两行。
-- 除主题标题与 LIVE 外不额外堆文案；代码窗口可用抽象彩色条和标点，不放难以辨认的小字。直播封面不使用语音朗读或声音选择主题。
+- Combine a bright e-girl palette with anime-style pixel art inspired by Japanese video games. Use square pixels, stepped contours, dark outlines, and offset shadows.
+- Use a pale `#fff8ff` background with hot pink `#ff5bbd`, vivid purple `#7745f5`, deep purple `#28163e`, mint green `#a0f6e5`, and small yellow accents.
+- Keep the character's purple hair, pink headphones with a cat motif, pink and mint hair clips, heart necklace, and oversized purple sweater. By default, she smiles with her cheek resting on her hand.
+- Place the large title on the left and the character on the right, with a few pixel graphics related to the theme. The default title means “Open Source Project Maintenance.” On the cover, set “开源项目” on the first line and “维护” on the second.
+- Limit the cover text to the title and LIVE. Use abstract colored bars and punctuation in code windows to keep them legible at small sizes. Exclude text-to-speech and voice selection themes from livestream covers.
 
-## 导出与检查
+## Export and review
 
-- 同目录保存 4:3 和 16:9 的 **PNG、JPG**；JPG 使用质量 95、4:4:4 色度采样。PNG 保留用于后续编辑。
-- 正式目录只保留选定的最终版本：4:3、16:9 各一份 PNG 和 JPG。中间版本使用临时目录，确认后清理；文件名不堆叠版本后缀。提示词只保留一份最终规格，放在 `../../prompts/`，并同步更新索引。
-- 必须对照原角色目视检查**脸宽与脸长、额头到下巴、颈部和躯干长度、头部与肩膀的关系**，不能仅凭整张画布宽高比一致就判断人物比例正确。再检查实际 16:9 裁切、中文与关键图形完整性，以及 4:3 的装饰密度。
+- Save both aspect ratios as **PNG and JPG** in the same directory. Export JPGs at quality 95 with 4:4:4 chroma sampling. Keep the PNGs for future edits.
+- Keep only the selected final files in the cover directory, one PNG and one JPG per aspect ratio. Store drafts in a temporary directory and clean it up after confirming the final versions. Avoid stacking version suffixes in filenames. Keep a single final prompt specification in `../../prompts/` and update the asset index to match.
+- Compare the character visually with the original artwork. Check **face width and length, forehead-to-chin distance, neck and torso length, and the size and position of the head relative to the shoulders**. The canvas aspect ratio alone cannot verify character proportions. Inspect the actual 16:9 crop to confirm that the Chinese title and key graphics are fully visible, then check the density of the decorations in the 4:3 master.
 
-## 可复用提示词
+## Reusable prompt
 
 ```text
-使用所附角色图保持相同身份、脸型、头身比例、姿势与像素画风，制作主题为「[直播主题]」的直播封面。人物不得横向或纵向拉伸。
-主图 2048×1536（4:3），需支持直接居中裁为 1920×1080（16:9）。
-所有重要内容放在 x=64～1984、y=228～1308 的居中裁切范围内，并尽量留出视觉余量。
-左侧为清晰的大标题「[标题第一行]」「[标题第二行]」和 LIVE，右侧为同一角色。
-使用粉紫、薄荷绿与浅色网格底；用与主题相关的像素图形辅助表达。
-上下可裁区域用更大、更密、成组叠放的像素装饰填满，组间用棋盘格和轨迹连接，不能只排一行小图标或留下空白边条。
-上下装饰允许被裁掉；标题、脸、耳机和主要图形不得被裁掉或遮挡。
-保持粗描边、方形像素和阶梯阴影，不添加其他宣传语、网址或水印。
+Create a livestream cover for “[stream theme]” using the attached character reference. Preserve the character's identity, face shape, head-to-body ratio, pose, and pixel art style. Scale the character uniformly.
+Create a 2048 × 1536 (4:3) master that supports a direct center crop to 1920 × 1080 (16:9).
+Keep all essential content within x = 64–1984 and y = 228–1308, with some space inside the crop edges wherever possible.
+On the left, set a large, legible title with “[title line 1]” above “[title line 2]” and include the LIVE badge. Place the same character on the right.
+Use pink, purple, and mint green on a pale grid background. Add pixel graphics that reflect the stream's theme.
+Fill the top and bottom crop bands with large, densely packed, overlapping groups of pixel decorations. Connect the groups with checkerboard patterns and trails to avoid a sparse row of icons or empty strips.
+The top and bottom decorations may be cropped. Keep the title, face, headphones, and main graphics fully visible and unobstructed.
+Use thick outlines, square pixels, and stepped shadows. Omit additional taglines, URLs, and watermarks.
 ```

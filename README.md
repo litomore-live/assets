@@ -1,25 +1,25 @@
-[![LitoMore Live Assets 仓库封面](covers/repository/assets.webp)](covers/repository/assets.png)
+[![LitoMore Live Assets repository cover](covers/repository/assets.webp)](covers/repository/assets.png)
 
 <h1 align="center">LitoMore Live Assets</h1>
 
-<p align="center">角色形象、网页视觉与直播封面。</p>
+<p align="center">Character artwork, website graphics, and livestream covers.</p>
 
-| 素材 | 尺寸 |
+| Asset | Dimensions (px) |
 | --- | --- |
-| [仓库封面](covers/repository/assets.png) | 1774 × 887 |
-| [网页角色](characters/pixel-streamer/hero.webp) | 800 × 800 |
-| [角色原图](characters/pixel-streamer/source.png) | 1254 × 1254 |
-| [Voices 分享封面](covers/voices/opengraph.png) | 1200 × 630 |
-| [Voices README 封面](covers/voices/readme.webp) | 1200 × 630 |
-| [Voices 封面原图](covers/voices/source.png) | 1734 × 907 |
-| [直播封面 · 4:3 主图](covers/live/open-source-maintenance-4x3.jpg) | 2048 × 1536 |
-| [直播封面 · 16:9 居中裁切](covers/live/open-source-maintenance-16x9.jpg) | 1920 × 1080 |
+| [Repository cover](covers/repository/assets.png) | 1774 × 887 |
+| [Website hero character](characters/pixel-streamer/hero.webp) | 800 × 800 |
+| [Original character artwork](characters/pixel-streamer/source.png) | 1254 × 1254 |
+| [Voices social sharing cover](covers/voices/opengraph.png) | 1200 × 630 |
+| [Voices README cover](covers/voices/readme.webp) | 1200 × 630 |
+| [Original Voices cover artwork](covers/voices/source.png) | 1734 × 907 |
+| [Livestream cover · 4:3 master](covers/live/open-source-maintenance-4x3.jpg) | 2048 × 1536 |
+| [Livestream cover · 16:9 center crop](covers/live/open-source-maintenance-16x9.jpg) | 1920 × 1080 |
 
-直播封面的 16:9 版从 4:3 主图正中裁出（左右各 64、上下各 228 像素），重要信息均保留。
+The 16:9 livestream cover is a center crop of the 4:3 master. It trims 64 pixels from each side and 228 pixels from the top and bottom, keeping all essential content in view.
 
-生成与编辑提示词见 [prompts/](prompts/)。
+The [prompts directory](prompts/) contains the prompts used to generate and edit the artwork.
 
-直播封面设计约定与可复用提示词见 [covers/live/README.md](covers/live/README.md)。
+For design guidelines and a reusable prompt, see the [livestream cover guide](covers/live/README.md).
 
 ## License
 
