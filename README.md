@@ -8,6 +8,7 @@
 | --- | --- |
 | [Repository cover](covers/repository/assets.png) | 1774 × 887 |
 | [LitoMore Live Notes repository cover](covers/notes/source.png) · [Prompt](prompts/notes-cover.txt) | 1774 × 887 |
+| [LitoMore Live Notes GitHub social preview](covers/notes/social-preview.png) · [Original PNG](covers/notes/social-preview-source.png) · [Prompt](prompts/notes-social-preview.txt) | 1280 × 640 |
 | [GitHub organization profile cover](covers/profile/readme.webp) · [Original PNG](covers/profile/source.png) · [Prompt](prompts/profile-cover.txt) | 1983 × 793 |
 | [GitHub organization avatar](organization/github-avatar.png) · [Prompts](prompts/organization-avatar.txt) | 1254 × 1254 |
 | [Website hero character](characters/pixel-streamer/hero.webp) | 800 × 800 |
