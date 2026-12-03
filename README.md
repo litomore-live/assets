@@ -7,6 +7,7 @@
 | Asset | Dimensions (px) |
 | --- | --- |
 | [Repository cover](covers/repository/assets.png) | 1774 × 887 |
+| [GitHub organization avatar](organization/github-avatar.png) · [Prompts](prompts/organization-avatar.txt) | 1254 × 1254 |
 | [Website hero character](characters/pixel-streamer/hero.webp) | 800 × 800 |
 | [Original character artwork](characters/pixel-streamer/source.png) | 1254 × 1254 |
 | [Voices social sharing cover](covers/voices/opengraph.png) | 1200 × 630 |
