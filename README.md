@@ -11,6 +11,7 @@
 | [LitoMore Live Notes GitHub social preview](covers/notes/social-preview.png) · [Original PNG](covers/notes/social-preview-source.png) · [Prompt](prompts/notes-social-preview.txt) | 1280 × 640 |
 | [GitHub organization profile cover](covers/profile/readme.webp) · [Original PNG](covers/profile/source.png) · [Prompt](prompts/profile-cover.txt) | 1983 × 793 |
 | [GitHub organization avatar](organization/github-avatar.png) · [Prompts](prompts/organization-avatar.txt) | 1254 × 1254 |
+| [GitHub App avatar](github-app/avatar.png) · [Prompt](prompts/github-app-avatar.txt) | 1254 × 1254 |
 | [Website hero character](characters/pixel-streamer/hero.webp) | 800 × 800 |
 | [Original character artwork](characters/pixel-streamer/source.png) | 1254 × 1254 |
 | [Voices social sharing cover](covers/voices/opengraph.png) | 1200 × 630 |
